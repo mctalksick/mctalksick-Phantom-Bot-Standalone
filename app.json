@@ -17,6 +17,10 @@
       "description": "Fallback owner number if it cannot be detected from the paired WhatsApp account",
       "value": ""
     },
+    "DASHBOARD_TOKEN": {
+      "description": "Optional random secret (at least 32 characters) to enable the authenticated control dashboard",
+      "value": ""
+    },
     "GEMINI_API_KEY": {
       "description": "Google Gemini API key for AI features (free from aistudio.google.com)",
       "value": ""

@@ -7,7 +7,7 @@ WhatsApp multi device bot
 </p>
 
 <p align="center">
-  <b>A powerful WhatsApp bot with 343+ commands</b><br/>
+  <b>A powerful WhatsApp bot with 346+ commands</b><br/>
   <i>AI • Football • Games • Economy • Islamic • Downloads • Converter Suite • Group Management</i>
 </p>
 
@@ -80,7 +80,7 @@ Edit `.env` (or `config.js`) to customize your bot:
 
 ---
 
-## 📋 Features — 343 Commands
+## 📋 Features — 346 Commands
 
 ### 🤖 Ai `18 commands`
 `ai` · `chatgpt` · `chatpdf` · `claude` · `deepsearch` · `deepseek` · `editimg` · `gemini` · `grok` · `imagine` · `llama` · `mixtral` · `openrouter` · `perplexity` · `removebg` · `solve` · `translate` · `vision`
@@ -109,8 +109,8 @@ Edit `.env` (or `config.js`) to customize your bot:
 ### 📌 General `13 commands`
 `alive` · `changelog` · `help` · `info` · `menu` · `owner` · `ping` · `repo` · `report` · `stats` · `store` · `support` · `uptime`
 
-### 👥 Group `64 commands`
-`activity` · `add` · `admins` · `analytics` · `announce` · `anonymous` · `antibadword` · `antidelete` · `antiflood` · `antiforeign` · `antilink` · `antispam` · `antistatus` · `ar` · `autoreact` · `ban` · `bizhours` · `chatrank` · `del` · `demote` · `disallow` · `gbackup` · `goodbye` · `groupinfo` · `groupreset` · `grouptransfer` · `hidetag` · `kick` · `kickall` · `leaderboard` · `link` · `list` · `mediaonly` · `members` · `modstats` · `mute` · `muteall` · `notes` · `pin` · `poll` · `promote` · `purge` · `recap` · `resetwarn` · `revoke` · `rules` · `setdesc` · `setgoodbye` · `setgrouppp` · `setname` · `setwelcome` · `sgroupadd` · `slowmode` · `tag` · `tagall` · `tempban` · `unmute` · `votekick` · `warn` · `welcome` · `whisper` · `whitelist` · `wrapped` · `🆕 Newbie`
+### 👥 Group `67 commands`
+`activity` · `add` · `admins` · `analytics` · `announce` · `anonymous` · `antibadword` · `antidelete` · `antiflood` · `antiforeign` · `antilink` · `antispam` · `antistatus` · `ar` · `autoreact` · `ban` · `bizhours` · `chatrank` · `del` · `demote` · `disallow` · `gbackup` · `goodbye` · `groupadmin` · `groupconfig` · `groupinfo` · `groupreset` · `grouptransfer` · `hidetag` · `kick` · `kickall` · `leaderboard` · `link` · `list` · `mediaonly` · `members` · `modstats` · `mute` · `muteall` · `notes` · `pending` · `pin` · `poll` · `promote` · `purge` · `recap` · `resetwarn` · `revoke` · `rules` · `setdesc` · `setgoodbye` · `setgrouppp` · `setname` · `setwelcome` · `sgroupadd` · `slowmode` · `tag` · `tagall` · `tempban` · `unmute` · `votekick` · `warn` · `welcome` · `whisper` · `whitelist` · `wrapped` · `🆕 Newbie`
 
 ### 🕌 Islamic `26 commands`
 `Adam (AS)` · `Mishary Rashid Alafasy` · `Sahih al-Bukhari` · `asmaul` · `dhikr` · `dua` · `duas99` · `fasting` · `fiqh` · `hajj` · `iftar` · `islamicdate` · `islamichistory` · `islamicname` · `islamicquiz` · `islamicschedule` · `juz` · `prayer` · `quran` · `ramadan` · `sadaqah` · `sahih` · `seerah` · `surah` · `tafsir` · `zakat`
@@ -139,6 +139,14 @@ Edit `.env` (or `config.js`) to customize your bot:
 ---
 
 ## 🚀 Deployment & Cloud Hosting
+
+### Operations dashboard
+
+Set `DASHBOARD_TOKEN` to a unique random secret of at least 32 characters to enable the authenticated control dashboard. For example, generate one with `openssl rand -hex 32`, then add it to the service's environment variables. On a web service, open `/dashboard` on the service URL; `/` and `/healthz` remain public health checks. Deploy as a web service with a `PORT` environment variable to expose these routes.
+
+The dashboard provides group-setting controls, moderator management, an audit log, and database/audit backups. Backups are retained for seven days and do not include WhatsApp session credentials. Keep the token private: anyone with it can view operational data and change group settings. WhatsApp group admins can use `.groupconfig <setting> on|off`, `.groupadmin add|remove|list [number]` to assign moderators, and `.pending` to view join requests.
+
+Supported settings are `welcome`, `goodbye`, `antibadword`, `antilink`, `antispam`, `antiflood`, and `antistatus`.
 
 ### ⚡ BotForge (Official Hosting — Highly Recommended) ⭐
 
@@ -208,5 +216,5 @@ See [LICENSE](LICENSE) for full details.
 
 <p align="center">
   <b>⚡ TalkSick v6.0.0</b><br/>
-  <i>343 commands · 18 categories · Powered by Phantom</i>
+  <i>346 commands · 18 categories · Powered by Phantom</i>
 </p>

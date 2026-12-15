@@ -13,6 +13,7 @@ const config = {
 
   PREFIX: process.env.PREFIX || ".",
   SESSION_ID: cleanEnv("SESSION_ID"),
+  DASHBOARD_TOKEN: cleanEnv("DASHBOARD_TOKEN"),
 
   GEMINI_API_KEY: cleanEnv("GEMINI_API_KEY"),
   GEMINI_MODEL: process.env.GEMINI_MODEL || "gemini-2.5-flash",
@@ -63,6 +64,9 @@ function validateConfig() {
   }
   if (!config.FOOTBALL_API_KEY) {
     warnings.push("FOOTBALL_API_KEY not set in .env — football commands will be limited");
+  }
+  if (config.DASHBOARD_TOKEN && Buffer.byteLength(config.DASHBOARD_TOKEN) < 32) {
+    warnings.push("DASHBOARD_TOKEN must be at least 32 characters to enable the control dashboard");
   }
   if (!config.ELEVENLABS_API_KEY) {
     warnings.push("ELEVENLABS_API_KEY not set in .env — premium TTS unavailable");

@@ -1,3 +1,7 @@
+# mctalksick-Phantom-Bot-Standalone
+
+WhatsApp multi device bot
+
 <p align="center">
   <img src="https://img.shields.io/badge/⚡_TALKSICK-v6.0.0-blueviolet?style=for-the-badge&labelColor=0d1117" alt="TalkSick"/>
 </p>

@@ -82,6 +82,8 @@ Edit `.env` (or `config.js`) to customize your bot:
 
 ## 📋 Features — 346 Commands
 
+The names below are catalog labels; some differ from the feature module filenames. Use `.help` or `.menu` in WhatsApp to see the command names and aliases available to your bot.
+
 ### 🤖 Ai `18 commands`
 `ai` · `chatgpt` · `chatpdf` · `claude` · `deepsearch` · `deepseek` · `editimg` · `gemini` · `grok` · `imagine` · `llama` · `mixtral` · `openrouter` · `perplexity` · `removebg` · `solve` · `translate` · `vision`
 
